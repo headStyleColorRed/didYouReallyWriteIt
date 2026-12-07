@@ -7,15 +7,9 @@
 
 import Foundation
 
-import MLX
 struct TokenWindow {
-    let tokenIdentifiers: MLXArray
-    let attentionMask: MLXArray
-
-    init(tokenIdentifiers: [Int], attentionMask: [Int]) {
-        self.tokenIdentifiers = MLXArray(tokenIdentifiers)
-        self.attentionMask = MLXArray(attentionMask)
-    }
+    let tokenIdentifiers: [Int]
+    let attentionMask: [Int]
 }
 
 struct WindowManager {

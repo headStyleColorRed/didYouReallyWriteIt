@@ -57,12 +57,12 @@ struct DidYouReallyWriteIt {
                 classifierLoss(
                     model: model,
                     tokenIdentifiers: input,
-                    attentionMask: window.attentionMask,
+                    attentionMask: MLXArray(window.attentionMask),
                     targetLabel: target
                 )
             }
 
-            let (loss, gradients) = lossAndGradientMethod(classifier, window.tokenIdentifiers, MLXArray(1))
+            let (loss, gradients) = lossAndGradientMethod(classifier, MLXArray(window.tokenIdentifiers), MLXArray(1))
 
             print("Loss =", loss)
             print("Gradients =", gradients)
