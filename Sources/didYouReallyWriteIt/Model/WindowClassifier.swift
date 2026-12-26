@@ -21,8 +21,6 @@ final class TinyTextClassifier: Module {
     }
 
     func callAsFunction(_ tokenIdentifiers: MLXArray, _ attentionMask: MLXArray) -> MLXArray {
-        // Convert the tokens array into an MLX one
-        let tokenIdentifiers = tokenIdentifiers
         // Fill the the matrix with the current tokens
         let tokenEmbeddings = embedding(tokenIdentifiers)
         // Convert the mask array into an MLX one
